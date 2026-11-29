@@ -1,0 +1,15 @@
+chr1	205845257	TCAGC>T	AF=0.000958466	.	.	PM20D1	intron_variant	
+chr2	108771679	A>AT	AF=0.00197498	Likely_benign	not_specified	RANBP2	intron_variant	
+chr3	81648954	C>G	AF=-1	Uncertain_significance	Glycogen_storage_disease,_type_IV	GBE1	missense_variant	p.Arg198Thr
+chr8	142917102	C>T	AF=0.00065703	Conflicting_classifications_of_pathogenicity	Hypoaldosteronism,_congenital|Glucocorticoid-remediable_aldosteronism|Inborn_genetic_diseases|not_provided|Corticosterone_methyloxidase_type_2_deficiency|Corticosterone_18-monooxygenase_deficiency	CYP11B2	missense_variant	p.Ala118Thr
+chr12	51663087	G>T	AF=0.000328731	Conflicting_classifications_of_pathogenicity	not_provided|Early-infantile_DEE	SCN8A	synonymous_variant	p.Thr90Thr
+chr12	52364882	T>C	AF=-1	.	.	KRT85	intron_variant	
+chr12	52381507	A>G	AF=-1	.	.	KRT84	missense_variant	p.Ser311Pro
+chr12	52449543	C>T	AF=0.000319898	.	.	KRT6B	missense_variant	p.Ala335Thr
+chr12	52586220	C>T	AF=4.75489e-05	.	.	KRT72	intron_variant	
+chr12	52591508	C>T	AF=1.54875e-05	.	.	KRT72	missense_variant	p.Ala307Thr
+chr12	52647860	T>C	AF=-1	.	.	KRT2	splice_region_variant&intron_variant	
+chr12	52811700	C>T	AF=7.13606e-05	.	.	KRT4	intron_variant	
+chr12	53065772	C>T	AF=-1	.	.	SPRYD3	3_prime_UTR_variant	
+chr16	3119854	C>T	AF=0.00287173	.	.	ZNF205	synonymous_variant	p.Ala398Ala
+chr21	26924251	A>G	AF=0.000984252	.	.	ADAMTS5	synonymous_variant	p.His865His

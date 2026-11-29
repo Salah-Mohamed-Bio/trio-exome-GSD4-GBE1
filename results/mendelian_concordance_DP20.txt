@@ -1,0 +1,1 @@
+DP>=20 sites=66718 consistent=66355 violations=363 concordance=99.46%

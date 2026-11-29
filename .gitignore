@@ -1,0 +1,18 @@
+# large data - never commit
+fastq/
+trimmed/
+bam/
+ref/*.fa
+ref/*.fa.*
+ref/*.gtf.gz
+ref/slivar/
+ref/clinvar/
+vcf/
+tmp/
+qc/**/*.zip
+*.bam
+*.bai
+*.fastq.gz
+*.vcf.gz
+*.vcf.gz.tbi
+*.g.vcf.gz
